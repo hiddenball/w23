@@ -16,8 +16,8 @@
         "abbreviation": "P"
       },
       "status": {
-        "code": "D60",
-        "description": "Injured 60-Day"
+        "code": "A",
+        "description": "Active"
       }
     },
     {
@@ -187,8 +187,8 @@
         "abbreviation": "P"
       },
       "status": {
-        "code": "RST",
-        "description": "Restricted List"
+        "code": "A",
+        "description": "Active"
       }
     },
     {
@@ -491,8 +491,8 @@
         "abbreviation": "P"
       },
       "status": {
-        "code": "D60",
-        "description": "Injured 60-Day"
+        "code": "A",
+        "description": "Active"
       }
     },
     {
@@ -795,8 +795,8 @@
         "abbreviation": "P"
       },
       "status": {
-        "code": "D60",
-        "description": "Injured 60-Day"
+        "code": "A",
+        "description": "Active"
       }
     },
     {
