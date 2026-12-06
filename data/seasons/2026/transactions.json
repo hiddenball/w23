@@ -220041,6 +220041,166 @@
       "description": "Los Angeles Dodgers optioned RHP Chayce McDermott to Oklahoma City Comets."
     },
     {
+      "id": 921572,
+      "person": {
+        "id": 656427,
+        "fullName": "Jack Flaherty",
+        "link": "/api/v1/people/656427",
+        "nameSlug": "jack-flaherty-656427"
+      },
+      "fromTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "toTeam": {
+        "id": 106,
+        "name": "Erie SeaWolves",
+        "link": "/api/v1/teams/106"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Detroit Tigers sent RHP Jack Flaherty on a rehab assignment to Erie SeaWolves."
+    },
+    {
+      "id": 921375,
+      "person": {
+        "id": 664849,
+        "fullName": "Danny Young",
+        "link": "/api/v1/people/664849",
+        "nameSlug": "danny-young-664849"
+      },
+      "fromTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "toTeam": {
+        "id": 6325,
+        "name": "Columbus Clingstones",
+        "link": "/api/v1/teams/6325"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Atlanta Braves sent LHP Danny Young on a rehab assignment to Columbus Clingstones."
+    },
+    {
+      "id": 921538,
+      "person": {
+        "id": 687597,
+        "fullName": "Jordan Beck",
+        "link": "/api/v1/people/687597",
+        "nameSlug": "jordan-beck-687597"
+      },
+      "fromTeam": {
+        "id": 115,
+        "name": "Colorado Rockies",
+        "link": "/api/v1/teams/115"
+      },
+      "toTeam": {
+        "id": 342,
+        "name": "Albuquerque Isotopes",
+        "link": "/api/v1/teams/342"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Colorado Rockies sent LF Jordan Beck on a rehab assignment to Albuquerque Isotopes."
+    },
+    {
+      "id": 921540,
+      "person": {
+        "id": 672820,
+        "fullName": "Lenyn Sosa",
+        "link": "/api/v1/people/672820",
+        "nameSlug": "lenyn-sosa-672820"
+      },
+      "fromTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "toTeam": {
+        "id": 424,
+        "name": "Dunedin Blue Jays",
+        "link": "/api/v1/teams/424"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Toronto Blue Jays sent 2B Lenyn Sosa on a rehab assignment to Dunedin Blue Jays."
+    },
+    {
+      "id": 921463,
+      "person": {
+        "id": 672580,
+        "fullName": "Maikel Garcia",
+        "link": "/api/v1/people/672580",
+        "nameSlug": "maikel-garcia-672580"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Kansas City Royals placed 3B Maikel Garcia on the 10-day injured list. Left hand muscle strain."
+    },
+    {
+      "id": 921725,
+      "person": {
+        "id": 843411,
+        "fullName": "Jeremi Rodriguez",
+        "link": "/api/v1/people/843411",
+        "nameSlug": "jeremi-rodriguez-843411"
+      },
+      "toTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "San Francisco Giants signed free agent SS Jeremi Rodriguez to a minor league contract."
+    },
+    {
+      "id": 921148,
+      "person": {
+        "id": 808154,
+        "fullName": "Davidxon Lara",
+        "link": "/api/v1/people/808154",
+        "nameSlug": "davidxon-lara-808154"
+      },
+      "toTeam": {
+        "id": 146,
+        "name": "Miami Marlins",
+        "link": "/api/v1/teams/146"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Miami Marlins signed free agent RHP Davidxon Lara to a minor league contract."
+    },
+    {
       "id": 921731,
       "person": {
         "id": 843414,
@@ -220086,6 +220246,171 @@
       "description": "Boston Red Sox sent 1B Romy Gonzalez on a rehab assignment to Worcester Red Sox."
     },
     {
+      "id": 921616,
+      "person": {
+        "id": 650859,
+        "fullName": "Luis Rengifo",
+        "link": "/api/v1/people/650859",
+        "nameSlug": "luis-rengifo-650859"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "REL",
+      "typeDesc": "Released",
+      "description": "Milwaukee Brewers released 3B Luis Rengifo."
+    },
+    {
+      "id": 921730,
+      "person": {
+        "id": 843413,
+        "fullName": "Yohali Geraldo",
+        "link": "/api/v1/people/843413",
+        "nameSlug": "yohali-geraldo-843413"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Philadelphia Phillies signed free agent SS Yohali Geraldo to a minor league contract."
+    },
+    {
+      "id": 921409,
+      "person": {
+        "id": 696522,
+        "fullName": "Hayden Juenger",
+        "link": "/api/v1/people/696522",
+        "nameSlug": "hayden-juenger-696522"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "DES",
+      "typeDesc": "Designated for Assignment",
+      "description": "Toronto Blue Jays designated RHP Hayden Juenger for assignment."
+    },
+    {
+      "id": 921672,
+      "person": {
+        "id": 666023,
+        "fullName": "Freddy Fermin",
+        "link": "/api/v1/people/666023",
+        "nameSlug": "freddy-fermin-666023"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated C Freddy Fermin from the 7-day injured list."
+    },
+    {
+      "id": 921522,
+      "person": {
+        "id": 671131,
+        "fullName": "Jackson Rutledge",
+        "link": "/api/v1/people/671131",
+        "nameSlug": "jackson-rutledge-671131"
+      },
+      "toTeam": {
+        "id": 143,
+        "name": "Philadelphia Phillies",
+        "link": "/api/v1/teams/143"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Philadelphia Phillies signed free agent RHP Jackson Rutledge to a minor league contract."
+    },
+    {
+      "id": 921531,
+      "person": {
+        "id": 843397,
+        "fullName": "Chien-Fan Lai",
+        "link": "/api/v1/people/843397",
+        "nameSlug": "chien-fan-lai-843397"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "New York Yankees signed free agent Chien-Fan Lai to a minor league contract."
+    },
+    {
+      "id": 923427,
+      "person": {
+        "id": 606192,
+        "fullName": "Teoscar Hernández",
+        "link": "/api/v1/people/606192",
+        "nameSlug": "teoscar-hernandez-606192"
+      },
+      "fromTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "toTeam": {
+        "id": 238,
+        "name": "Oklahoma City Comets",
+        "link": "/api/v1/teams/238"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Los Angeles Dodgers sent LF Teoscar Hernández on a rehab assignment to Oklahoma City Comets."
+    },
+    {
+      "id": 921477,
+      "person": {
+        "id": 594835,
+        "fullName": "Marco Gonzales",
+        "link": "/api/v1/people/594835",
+        "nameSlug": "marco-gonzales-594835"
+      },
+      "toTeam": {
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Texas Rangers signed free agent LHP Marco Gonzales to a minor league contract."
+    },
+    {
       "id": 934128,
       "person": {
         "id": 672820,
@@ -220112,6 +220437,101 @@
     },
     {
       "id": 934124,
+      "person": {
+        "id": 672820,
+        "fullName": "Lenyn Sosa",
+        "link": "/api/v1/people/672820",
+        "nameSlug": "lenyn-sosa-672820"
+      },
+      "fromTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "toTeam": {
+        "id": 424,
+        "name": "Dunedin Blue Jays",
+        "link": "/api/v1/teams/424"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Toronto Blue Jays sent 2B Lenyn Sosa on a rehab assignment to Dunedin Blue Jays."
+    },
+    {
+      "id": 921466,
+      "person": {
+        "id": 663776,
+        "fullName": "Patrick Sandoval",
+        "link": "/api/v1/people/663776",
+        "nameSlug": "patrick-sandoval-663776"
+      },
+      "fromTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "toTeam": {
+        "id": 533,
+        "name": "Worcester Red Sox",
+        "link": "/api/v1/teams/533"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Boston Red Sox sent LHP Patrick Sandoval on a rehab assignment to Worcester Red Sox."
+    },
+    {
+      "id": 921469,
+      "person": {
+        "id": 668800,
+        "fullName": "Andrew Knizner",
+        "link": "/api/v1/people/668800",
+        "nameSlug": "andrew-knizner-668800"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Boston Red Sox signed free agent C Andrew Knizner to a minor league contract."
+    },
+    {
+      "id": 921525,
+      "person": {
+        "id": 668881,
+        "fullName": "Hunter Greene",
+        "link": "/api/v1/people/668881",
+        "nameSlug": "hunter-greene-668881"
+      },
+      "fromTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "toTeam": {
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "resolutionDate": "2026-06-23",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "Cincinnati Reds sent RHP Hunter Greene on a rehab assignment to Louisville Bats."
+    },
+    {
+      "id": 921311,
       "person": {
         "id": 672820,
         "fullName": "Lenyn Sosa",
@@ -220219,71 +220639,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Baltimore Orioles sent RF Dylan Beavers on a rehab assignment to Norfolk Tides."
-    },
-    {
-      "id": 921531,
-      "person": {
-        "id": 843397,
-        "fullName": "Chien-Fan Lai",
-        "link": "/api/v1/people/843397",
-        "nameSlug": "chien-fan-lai-843397"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "New York Yankees signed free agent Chien-Fan Lai to a minor league contract."
-    },
-    {
-      "id": 923427,
-      "person": {
-        "id": 606192,
-        "fullName": "Teoscar Hernández",
-        "link": "/api/v1/people/606192",
-        "nameSlug": "teoscar-hernandez-606192"
-      },
-      "fromTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "toTeam": {
-        "id": 238,
-        "name": "Oklahoma City Comets",
-        "link": "/api/v1/teams/238"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Los Angeles Dodgers sent LF Teoscar Hernández on a rehab assignment to Oklahoma City Comets."
-    },
-    {
-      "id": 921477,
-      "person": {
-        "id": 594835,
-        "fullName": "Marco Gonzales",
-        "link": "/api/v1/people/594835",
-        "nameSlug": "marco-gonzales-594835"
-      },
-      "toTeam": {
-        "id": 140,
-        "name": "Texas Rangers",
-        "link": "/api/v1/teams/140"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Texas Rangers signed free agent LHP Marco Gonzales to a minor league contract."
     },
     {
       "id": 921537,
@@ -220441,101 +220796,6 @@
       "description": "Los Angeles Dodgers sent LF Teoscar Hernández on a rehab assignment to Oklahoma City Comets."
     },
     {
-      "id": 921466,
-      "person": {
-        "id": 663776,
-        "fullName": "Patrick Sandoval",
-        "link": "/api/v1/people/663776",
-        "nameSlug": "patrick-sandoval-663776"
-      },
-      "fromTeam": {
-        "id": 111,
-        "name": "Boston Red Sox",
-        "link": "/api/v1/teams/111"
-      },
-      "toTeam": {
-        "id": 533,
-        "name": "Worcester Red Sox",
-        "link": "/api/v1/teams/533"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Boston Red Sox sent LHP Patrick Sandoval on a rehab assignment to Worcester Red Sox."
-    },
-    {
-      "id": 921469,
-      "person": {
-        "id": 668800,
-        "fullName": "Andrew Knizner",
-        "link": "/api/v1/people/668800",
-        "nameSlug": "andrew-knizner-668800"
-      },
-      "toTeam": {
-        "id": 111,
-        "name": "Boston Red Sox",
-        "link": "/api/v1/teams/111"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Boston Red Sox signed free agent C Andrew Knizner to a minor league contract."
-    },
-    {
-      "id": 921525,
-      "person": {
-        "id": 668881,
-        "fullName": "Hunter Greene",
-        "link": "/api/v1/people/668881",
-        "nameSlug": "hunter-greene-668881"
-      },
-      "fromTeam": {
-        "id": 113,
-        "name": "Cincinnati Reds",
-        "link": "/api/v1/teams/113"
-      },
-      "toTeam": {
-        "id": 416,
-        "name": "Louisville Bats",
-        "link": "/api/v1/teams/416"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Cincinnati Reds sent RHP Hunter Greene on a rehab assignment to Louisville Bats."
-    },
-    {
-      "id": 921311,
-      "person": {
-        "id": 672820,
-        "fullName": "Lenyn Sosa",
-        "link": "/api/v1/people/672820",
-        "nameSlug": "lenyn-sosa-672820"
-      },
-      "fromTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "toTeam": {
-        "id": 424,
-        "name": "Dunedin Blue Jays",
-        "link": "/api/v1/teams/424"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Toronto Blue Jays sent 2B Lenyn Sosa on a rehab assignment to Dunedin Blue Jays."
-    },
-    {
       "id": 921728,
       "person": {
         "id": 668822,
@@ -220558,66 +220818,6 @@
       "typeCode": "ACQ",
       "typeDesc": "Acquired",
       "description": "Washington Nationals acquired RHP Blake Brown from the Gastonia Ghost Peppers of the Atlantic League."
-    },
-    {
-      "id": 921616,
-      "person": {
-        "id": 650859,
-        "fullName": "Luis Rengifo",
-        "link": "/api/v1/people/650859",
-        "nameSlug": "luis-rengifo-650859"
-      },
-      "toTeam": {
-        "id": 158,
-        "name": "Milwaukee Brewers",
-        "link": "/api/v1/teams/158"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "REL",
-      "typeDesc": "Released",
-      "description": "Milwaukee Brewers released 3B Luis Rengifo."
-    },
-    {
-      "id": 921730,
-      "person": {
-        "id": 843413,
-        "fullName": "Yohali Geraldo",
-        "link": "/api/v1/people/843413",
-        "nameSlug": "yohali-geraldo-843413"
-      },
-      "toTeam": {
-        "id": 143,
-        "name": "Philadelphia Phillies",
-        "link": "/api/v1/teams/143"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Philadelphia Phillies signed free agent SS Yohali Geraldo to a minor league contract."
-    },
-    {
-      "id": 921409,
-      "person": {
-        "id": 696522,
-        "fullName": "Hayden Juenger",
-        "link": "/api/v1/people/696522",
-        "nameSlug": "hayden-juenger-696522"
-      },
-      "toTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "DES",
-      "typeDesc": "Designated for Assignment",
-      "description": "Toronto Blue Jays designated RHP Hayden Juenger for assignment."
     },
     {
       "id": 921142,
@@ -220685,12 +220885,12 @@
       "description": "Atlanta Braves sent DH Kyle Farmer on a rehab assignment to Columbus Clingstones."
     },
     {
-      "id": 921572,
+      "id": 921455,
       "person": {
-        "id": 656427,
-        "fullName": "Jack Flaherty",
-        "link": "/api/v1/people/656427",
-        "nameSlug": "jack-flaherty-656427"
+        "id": 669360,
+        "fullName": "Trei Cruz",
+        "link": "/api/v1/people/669360",
+        "nameSlug": "trei-cruz-669360"
       },
       "fromTeam": {
         "id": 116,
@@ -220698,191 +220898,15 @@
         "link": "/api/v1/teams/116"
       },
       "toTeam": {
-        "id": 106,
-        "name": "Erie SeaWolves",
-        "link": "/api/v1/teams/106"
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
       },
       "date": "2026-06-23",
       "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Detroit Tigers sent RHP Jack Flaherty on a rehab assignment to Erie SeaWolves."
-    },
-    {
-      "id": 921672,
-      "person": {
-        "id": 666023,
-        "fullName": "Freddy Fermin",
-        "link": "/api/v1/people/666023",
-        "nameSlug": "freddy-fermin-666023"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres activated C Freddy Fermin from the 7-day injured list."
-    },
-    {
-      "id": 921522,
-      "person": {
-        "id": 671131,
-        "fullName": "Jackson Rutledge",
-        "link": "/api/v1/people/671131",
-        "nameSlug": "jackson-rutledge-671131"
-      },
-      "toTeam": {
-        "id": 143,
-        "name": "Philadelphia Phillies",
-        "link": "/api/v1/teams/143"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Philadelphia Phillies signed free agent RHP Jackson Rutledge to a minor league contract."
-    },
-    {
-      "id": 921375,
-      "person": {
-        "id": 664849,
-        "fullName": "Danny Young",
-        "link": "/api/v1/people/664849",
-        "nameSlug": "danny-young-664849"
-      },
-      "fromTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "toTeam": {
-        "id": 6325,
-        "name": "Columbus Clingstones",
-        "link": "/api/v1/teams/6325"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Atlanta Braves sent LHP Danny Young on a rehab assignment to Columbus Clingstones."
-    },
-    {
-      "id": 921538,
-      "person": {
-        "id": 687597,
-        "fullName": "Jordan Beck",
-        "link": "/api/v1/people/687597",
-        "nameSlug": "jordan-beck-687597"
-      },
-      "fromTeam": {
-        "id": 115,
-        "name": "Colorado Rockies",
-        "link": "/api/v1/teams/115"
-      },
-      "toTeam": {
-        "id": 342,
-        "name": "Albuquerque Isotopes",
-        "link": "/api/v1/teams/342"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Colorado Rockies sent LF Jordan Beck on a rehab assignment to Albuquerque Isotopes."
-    },
-    {
-      "id": 921540,
-      "person": {
-        "id": 672820,
-        "fullName": "Lenyn Sosa",
-        "link": "/api/v1/people/672820",
-        "nameSlug": "lenyn-sosa-672820"
-      },
-      "fromTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
-      },
-      "toTeam": {
-        "id": 424,
-        "name": "Dunedin Blue Jays",
-        "link": "/api/v1/teams/424"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "Toronto Blue Jays sent 2B Lenyn Sosa on a rehab assignment to Dunedin Blue Jays."
-    },
-    {
-      "id": 921463,
-      "person": {
-        "id": 672580,
-        "fullName": "Maikel Garcia",
-        "link": "/api/v1/people/672580",
-        "nameSlug": "maikel-garcia-672580"
-      },
-      "toTeam": {
-        "id": 118,
-        "name": "Kansas City Royals",
-        "link": "/api/v1/teams/118"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Kansas City Royals placed 3B Maikel Garcia on the 10-day injured list. Left hand muscle strain."
-    },
-    {
-      "id": 921725,
-      "person": {
-        "id": 843411,
-        "fullName": "Jeremi Rodriguez",
-        "link": "/api/v1/people/843411",
-        "nameSlug": "jeremi-rodriguez-843411"
-      },
-      "toTeam": {
-        "id": 137,
-        "name": "San Francisco Giants",
-        "link": "/api/v1/teams/137"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "San Francisco Giants signed free agent SS Jeremi Rodriguez to a minor league contract."
-    },
-    {
-      "id": 921148,
-      "person": {
-        "id": 808154,
-        "fullName": "Davidxon Lara",
-        "link": "/api/v1/people/808154",
-        "nameSlug": "davidxon-lara-808154"
-      },
-      "toTeam": {
-        "id": 146,
-        "name": "Miami Marlins",
-        "link": "/api/v1/teams/146"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "resolutionDate": "2026-06-23",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Miami Marlins signed free agent RHP Davidxon Lara to a minor league contract."
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "Detroit Tigers optioned CF Trei Cruz to Toledo Mud Hens."
     },
     {
       "id": 921429,
@@ -220909,118 +220933,28 @@
       "description": "Minnesota Twins selected the contract of RHP Austin Voth from St. Paul Saints."
     },
     {
-      "id": 921613,
-      "fromTeam": {
-        "id": 139,
-        "name": "Tampa Bay Rays",
-        "link": "/api/v1/teams/139"
-      },
-      "toTeam": {
-        "id": 138,
-        "name": "St. Louis Cardinals",
-        "link": "/api/v1/teams/138"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "typeCode": "TR",
-      "typeDesc": "Trade",
-      "description": "St. Louis Cardinals traded RHP Chris Roycroft to Tampa Bay Rays for Player To Be Named Later."
-    },
-    {
-      "id": 921613,
+      "id": 921673,
       "person": {
-        "id": 688297,
-        "fullName": "Chris Roycroft",
-        "link": "/api/v1/people/688297",
-        "nameSlug": "chris-roycroft-688297"
+        "id": 675448,
+        "fullName": "Blake Hunt",
+        "link": "/api/v1/people/675448",
+        "nameSlug": "blake-hunt-675448"
       },
       "fromTeam": {
-        "id": 138,
-        "name": "St. Louis Cardinals",
-        "link": "/api/v1/teams/138"
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
       },
       "toTeam": {
-        "id": 139,
-        "name": "Tampa Bay Rays",
-        "link": "/api/v1/teams/139"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "typeCode": "TR",
-      "typeDesc": "Trade",
-      "description": "St. Louis Cardinals traded RHP Chris Roycroft to Tampa Bay Rays for Player To Be Named Later."
-    },
-    {
-      "id": 921614,
-      "person": {
-        "id": 688297,
-        "fullName": "Chris Roycroft",
-        "link": "/api/v1/people/688297",
-        "nameSlug": "chris-roycroft-688297"
-      },
-      "fromTeam": {
-        "id": 139,
-        "name": "Tampa Bay Rays",
-        "link": "/api/v1/teams/139"
-      },
-      "toTeam": {
-        "id": 234,
-        "name": "Durham Bulls",
-        "link": "/api/v1/teams/234"
+        "id": 4904,
+        "name": "El Paso Chihuahuas",
+        "link": "/api/v1/teams/4904"
       },
       "date": "2026-06-23",
       "effectiveDate": "2026-06-23",
       "typeCode": "OPT",
       "typeDesc": "Optioned",
-      "description": "Tampa Bay Rays optioned RHP Chris Roycroft to Durham Bulls."
-    },
-    {
-      "id": 921455,
-      "person": {
-        "id": 669360,
-        "fullName": "Trei Cruz",
-        "link": "/api/v1/people/669360",
-        "nameSlug": "trei-cruz-669360"
-      },
-      "fromTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
-      },
-      "toTeam": {
-        "id": 512,
-        "name": "Toledo Mud Hens",
-        "link": "/api/v1/teams/512"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "Detroit Tigers optioned CF Trei Cruz to Toledo Mud Hens."
-    },
-    {
-      "id": 921496,
-      "person": {
-        "id": 668970,
-        "fullName": "Gavin Hollowell",
-        "link": "/api/v1/people/668970",
-        "nameSlug": "gavin-hollowell-668970"
-      },
-      "fromTeam": {
-        "id": 112,
-        "name": "Chicago Cubs",
-        "link": "/api/v1/teams/112"
-      },
-      "toTeam": {
-        "id": 451,
-        "name": "Iowa Cubs",
-        "link": "/api/v1/teams/451"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "Chicago Cubs optioned RHP Gavin Hollowell to Iowa Cubs."
+      "description": "San Diego Padres optioned C Blake Hunt to El Paso Chihuahuas."
     },
     {
       "id": 921408,
@@ -221047,28 +220981,52 @@
       "description": "Toronto Blue Jays optioned RHP Lazaro Estrada to Buffalo Bisons."
     },
     {
-      "id": 921509,
+      "id": 921430,
       "person": {
-        "id": 666931,
-        "fullName": "Jared Oliva",
-        "link": "/api/v1/people/666931",
-        "nameSlug": "jared-oliva-666931"
+        "id": 689520,
+        "fullName": "Cody Laweryson",
+        "link": "/api/v1/people/689520",
+        "nameSlug": "cody-laweryson-689520"
       },
       "fromTeam": {
-        "id": 137,
-        "name": "San Francisco Giants",
-        "link": "/api/v1/teams/137"
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
       },
       "toTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
+        "id": 1960,
+        "name": "St. Paul Saints",
+        "link": "/api/v1/teams/1960"
       },
       "date": "2026-06-23",
       "effectiveDate": "2026-06-23",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "New York Mets claimed CF Jared Oliva off waivers from San Francisco Giants."
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "Minnesota Twins optioned RHP Cody Laweryson to St. Paul Saints."
+    },
+    {
+      "id": 921324,
+      "person": {
+        "id": 666181,
+        "fullName": "Will Benson",
+        "link": "/api/v1/people/666181",
+        "nameSlug": "will-benson-666181"
+      },
+      "fromTeam": {
+        "id": 113,
+        "name": "Cincinnati Reds",
+        "link": "/api/v1/teams/113"
+      },
+      "toTeam": {
+        "id": 416,
+        "name": "Louisville Bats",
+        "link": "/api/v1/teams/416"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "Cincinnati Reds optioned RF Will Benson to Louisville Bats."
     },
     {
       "id": 921753,
@@ -221093,6 +221051,144 @@
       "typeCode": "ACQ",
       "typeDesc": "Acquired",
       "description": "Colorado Rockies acquired IF Parker Coddou from the Tri-City ValleyCats of the Frontier League."
+    },
+    {
+      "id": 921613,
+      "fromTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "toTeam": {
+        "id": 138,
+        "name": "St. Louis Cardinals",
+        "link": "/api/v1/teams/138"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "St. Louis Cardinals traded RHP Chris Roycroft to Tampa Bay Rays for Player To Be Named Later."
+    },
+    {
+      "id": 921613,
+      "person": {
+        "id": 688297,
+        "fullName": "Chris Roycroft",
+        "link": "/api/v1/people/688297",
+        "nameSlug": "chris-roycroft-688297"
+      },
+      "fromTeam": {
+        "id": 138,
+        "name": "St. Louis Cardinals",
+        "link": "/api/v1/teams/138"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "typeCode": "TR",
+      "typeDesc": "Trade",
+      "description": "St. Louis Cardinals traded RHP Chris Roycroft to Tampa Bay Rays for Player To Be Named Later."
+    },
+    {
+      "id": 921331,
+      "person": {
+        "id": 641555,
+        "fullName": "J.C. Escarra",
+        "link": "/api/v1/people/641555",
+        "nameSlug": "j-c-escarra-641555"
+      },
+      "fromTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "New York Yankees recalled C J.C. Escarra from Scranton/Wilkes-Barre RailRiders."
+    },
+    {
+      "id": 921454,
+      "person": {
+        "id": 701162,
+        "fullName": "Ben Malgeri",
+        "link": "/api/v1/people/701162",
+        "nameSlug": "ben-malgeri-701162"
+      },
+      "fromTeam": {
+        "id": 512,
+        "name": "Toledo Mud Hens",
+        "link": "/api/v1/teams/512"
+      },
+      "toTeam": {
+        "id": 116,
+        "name": "Detroit Tigers",
+        "link": "/api/v1/teams/116"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "typeCode": "SE",
+      "typeDesc": "Selected",
+      "description": "Detroit Tigers selected the contract of CF Ben Malgeri from Toledo Mud Hens."
+    },
+    {
+      "id": 921509,
+      "person": {
+        "id": 666931,
+        "fullName": "Jared Oliva",
+        "link": "/api/v1/people/666931",
+        "nameSlug": "jared-oliva-666931"
+      },
+      "fromTeam": {
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
+      },
+      "toTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "New York Mets claimed CF Jared Oliva off waivers from San Francisco Giants."
+    },
+    {
+      "id": 921626,
+      "person": {
+        "id": 676664,
+        "fullName": "JP Sears",
+        "link": "/api/v1/people/676664",
+        "nameSlug": "jp-sears-676664"
+      },
+      "fromTeam": {
+        "id": 4904,
+        "name": "El Paso Chihuahuas",
+        "link": "/api/v1/teams/4904"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "San Diego Padres recalled LHP JP Sears from El Paso Chihuahuas."
     },
     {
       "id": 921562,
@@ -221167,78 +221263,6 @@
       "description": "Athletics acquired OF Jake Reinisch from the Tri-City ValleyCats of the Frontier League."
     },
     {
-      "id": 921462,
-      "person": {
-        "id": 668942,
-        "fullName": "Josh Rojas",
-        "link": "/api/v1/people/668942",
-        "nameSlug": "josh-rojas-668942"
-      },
-      "fromTeam": {
-        "id": 541,
-        "name": "Omaha Storm Chasers",
-        "link": "/api/v1/teams/541"
-      },
-      "toTeam": {
-        "id": 118,
-        "name": "Kansas City Royals",
-        "link": "/api/v1/teams/118"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "Kansas City Royals recalled 3B Josh Rojas from Omaha Storm Chasers."
-    },
-    {
-      "id": 921748,
-      "person": {
-        "id": 656181,
-        "fullName": "Spencer Adams",
-        "link": "/api/v1/people/656181",
-        "nameSlug": "spencer-adams-656181"
-      },
-      "fromTeam": {
-        "id": 5508,
-        "name": "Gastonia Ghost Peppers",
-        "link": "/api/v1/teams/5508"
-      },
-      "toTeam": {
-        "id": 140,
-        "name": "Texas Rangers",
-        "link": "/api/v1/teams/140"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "typeCode": "ACQ",
-      "typeDesc": "Acquired",
-      "description": "Texas Rangers acquired RHP Spencer Adams from the Gastonia Ghost Peppers of the Atlantic League."
-    },
-    {
-      "id": 921331,
-      "person": {
-        "id": 641555,
-        "fullName": "J.C. Escarra",
-        "link": "/api/v1/people/641555",
-        "nameSlug": "j-c-escarra-641555"
-      },
-      "fromTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "New York Yankees recalled C J.C. Escarra from Scranton/Wilkes-Barre RailRiders."
-    },
-    {
       "id": 922171,
       "person": {
         "id": 835862,
@@ -221263,124 +221287,100 @@
       "description": "Arizona Diamondbacks acquired RHP Julien Hernandez from the Long Beach Coast of the Pioneer League."
     },
     {
-      "id": 921626,
+      "id": 921614,
       "person": {
-        "id": 676664,
-        "fullName": "JP Sears",
-        "link": "/api/v1/people/676664",
-        "nameSlug": "jp-sears-676664"
+        "id": 688297,
+        "fullName": "Chris Roycroft",
+        "link": "/api/v1/people/688297",
+        "nameSlug": "chris-roycroft-688297"
       },
       "fromTeam": {
-        "id": 4904,
-        "name": "El Paso Chihuahuas",
-        "link": "/api/v1/teams/4904"
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
       },
       "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
+        "id": 234,
+        "name": "Durham Bulls",
+        "link": "/api/v1/teams/234"
+      },
+      "date": "2026-06-23",
+      "effectiveDate": "2026-06-23",
+      "typeCode": "OPT",
+      "typeDesc": "Optioned",
+      "description": "Tampa Bay Rays optioned RHP Chris Roycroft to Durham Bulls."
+    },
+    {
+      "id": 921462,
+      "person": {
+        "id": 668942,
+        "fullName": "Josh Rojas",
+        "link": "/api/v1/people/668942",
+        "nameSlug": "josh-rojas-668942"
+      },
+      "fromTeam": {
+        "id": 541,
+        "name": "Omaha Storm Chasers",
+        "link": "/api/v1/teams/541"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
       },
       "date": "2026-06-23",
       "effectiveDate": "2026-06-23",
       "typeCode": "CU",
       "typeDesc": "Recalled",
-      "description": "San Diego Padres recalled LHP JP Sears from El Paso Chihuahuas."
+      "description": "Kansas City Royals recalled 3B Josh Rojas from Omaha Storm Chasers."
     },
     {
-      "id": 921324,
+      "id": 921496,
       "person": {
-        "id": 666181,
-        "fullName": "Will Benson",
-        "link": "/api/v1/people/666181",
-        "nameSlug": "will-benson-666181"
+        "id": 668970,
+        "fullName": "Gavin Hollowell",
+        "link": "/api/v1/people/668970",
+        "nameSlug": "gavin-hollowell-668970"
       },
       "fromTeam": {
-        "id": 113,
-        "name": "Cincinnati Reds",
-        "link": "/api/v1/teams/113"
+        "id": 112,
+        "name": "Chicago Cubs",
+        "link": "/api/v1/teams/112"
       },
       "toTeam": {
-        "id": 416,
-        "name": "Louisville Bats",
-        "link": "/api/v1/teams/416"
+        "id": 451,
+        "name": "Iowa Cubs",
+        "link": "/api/v1/teams/451"
       },
       "date": "2026-06-23",
       "effectiveDate": "2026-06-23",
       "typeCode": "OPT",
       "typeDesc": "Optioned",
-      "description": "Cincinnati Reds optioned RF Will Benson to Louisville Bats."
+      "description": "Chicago Cubs optioned RHP Gavin Hollowell to Iowa Cubs."
     },
     {
-      "id": 921673,
+      "id": 921748,
       "person": {
-        "id": 675448,
-        "fullName": "Blake Hunt",
-        "link": "/api/v1/people/675448",
-        "nameSlug": "blake-hunt-675448"
+        "id": 656181,
+        "fullName": "Spencer Adams",
+        "link": "/api/v1/people/656181",
+        "nameSlug": "spencer-adams-656181"
       },
       "fromTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
+        "id": 5508,
+        "name": "Gastonia Ghost Peppers",
+        "link": "/api/v1/teams/5508"
       },
       "toTeam": {
-        "id": 4904,
-        "name": "El Paso Chihuahuas",
-        "link": "/api/v1/teams/4904"
+        "id": 140,
+        "name": "Texas Rangers",
+        "link": "/api/v1/teams/140"
       },
       "date": "2026-06-23",
       "effectiveDate": "2026-06-23",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "San Diego Padres optioned C Blake Hunt to El Paso Chihuahuas."
-    },
-    {
-      "id": 921430,
-      "person": {
-        "id": 689520,
-        "fullName": "Cody Laweryson",
-        "link": "/api/v1/people/689520",
-        "nameSlug": "cody-laweryson-689520"
-      },
-      "fromTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "toTeam": {
-        "id": 1960,
-        "name": "St. Paul Saints",
-        "link": "/api/v1/teams/1960"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "typeCode": "OPT",
-      "typeDesc": "Optioned",
-      "description": "Minnesota Twins optioned RHP Cody Laweryson to St. Paul Saints."
-    },
-    {
-      "id": 921454,
-      "person": {
-        "id": 701162,
-        "fullName": "Ben Malgeri",
-        "link": "/api/v1/people/701162",
-        "nameSlug": "ben-malgeri-701162"
-      },
-      "fromTeam": {
-        "id": 512,
-        "name": "Toledo Mud Hens",
-        "link": "/api/v1/teams/512"
-      },
-      "toTeam": {
-        "id": 116,
-        "name": "Detroit Tigers",
-        "link": "/api/v1/teams/116"
-      },
-      "date": "2026-06-23",
-      "effectiveDate": "2026-06-23",
-      "typeCode": "SE",
-      "typeDesc": "Selected",
-      "description": "Detroit Tigers selected the contract of CF Ben Malgeri from Toledo Mud Hens."
+      "typeCode": "ACQ",
+      "typeDesc": "Acquired",
+      "description": "Texas Rangers acquired RHP Spencer Adams from the Gastonia Ghost Peppers of the Atlantic League."
     },
     {
       "id": 921852,
@@ -350526,346 +350526,6 @@
       "description": "San Diego Padres activated RHP Mason Miller from the paternity list."
     },
     {
-      "id": 945409,
-      "person": {
-        "id": 678184,
-        "fullName": "Garrett Hawkins",
-        "link": "/api/v1/people/678184",
-        "nameSlug": "garrett-hawkins-678184"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres activated RHP Garrett Hawkins."
-    },
-    {
-      "id": 945411,
-      "person": {
-        "id": 593974,
-        "fullName": "Wandy Peralta",
-        "link": "/api/v1/people/593974",
-        "nameSlug": "wandy-peralta-593974"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres activated LHP Wandy Peralta."
-    },
-    {
-      "id": 945415,
-      "person": {
-        "id": 695238,
-        "fullName": "Will Wagner",
-        "link": "/api/v1/people/695238",
-        "nameSlug": "will-wagner-695238"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres activated DH Will Wagner."
-    },
-    {
-      "id": 945399,
-      "person": {
-        "id": 691176,
-        "fullName": "Jasson Domínguez",
-        "link": "/api/v1/people/691176",
-        "nameSlug": "jasson-dominguez-691176"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "New York Yankees activated RF Jasson Domínguez."
-    },
-    {
-      "id": 945410,
-      "person": {
-        "id": 669200,
-        "fullName": "Mason McCoy",
-        "link": "/api/v1/people/669200",
-        "nameSlug": "mason-mccoy-669200"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres activated 2B Mason McCoy."
-    },
-    {
-      "id": 945416,
-      "person": {
-        "id": 823550,
-        "fullName": "Sung-Mun Song",
-        "link": "/api/v1/people/823550",
-        "nameSlug": "sung-mun-song-823550"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres activated 2B Sung-Mun Song."
-    },
-    {
-      "id": 945417,
-      "person": {
-        "id": 669398,
-        "fullName": "Gage Workman",
-        "link": "/api/v1/people/669398",
-        "nameSlug": "gage-workman-669398"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres activated 3B Gage Workman."
-    },
-    {
-      "id": 945421,
-      "person": {
-        "id": 663897,
-        "fullName": "Luke Williams",
-        "link": "/api/v1/people/663897",
-        "nameSlug": "luke-williams-663897"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Atlanta Braves activated SS Luke Williams."
-    },
-    {
-      "id": 945420,
-      "person": {
-        "id": 675916,
-        "fullName": "James Karinchak",
-        "link": "/api/v1/people/675916",
-        "nameSlug": "james-karinchak-675916"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Atlanta Braves activated RHP James Karinchak."
-    },
-    {
-      "id": 945406,
-      "person": {
-        "id": 666745,
-        "fullName": "Jhony Brito",
-        "link": "/api/v1/people/666745",
-        "nameSlug": "jhony-brito-666745"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres activated RHP Jhony Brito."
-    },
-    {
-      "id": 945398,
-      "person": {
-        "id": 642708,
-        "fullName": "Amed Rosario",
-        "link": "/api/v1/people/642708",
-        "nameSlug": "amed-rosario-642708"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "New York Yankees activated 3B Amed Rosario."
-    },
-    {
-      "id": 945424,
-      "person": {
-        "id": 805347,
-        "fullName": "Jim Jarvis",
-        "link": "/api/v1/people/805347",
-        "nameSlug": "jim-jarvis-805347"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Atlanta Braves activated SS Jim Jarvis."
-    },
-    {
-      "id": 945428,
-      "person": {
-        "id": 642086,
-        "fullName": "Dominic Smith",
-        "link": "/api/v1/people/642086",
-        "nameSlug": "dominic-smith-642086"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Atlanta Braves activated DH Dominic Smith."
-    },
-    {
-      "id": 945429,
-      "person": {
-        "id": 700413,
-        "fullName": "Tyler Uberstine",
-        "link": "/api/v1/people/700413",
-        "nameSlug": "tyler-uberstine-700413"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Atlanta Braves activated RHP Tyler Uberstine."
-    },
-    {
-      "id": 945454,
-      "person": {
-        "id": 844966,
-        "fullName": "Maikol Lora",
-        "link": "/api/v1/people/844966",
-        "nameSlug": "maikol-lora-844966"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Dodgers signed free agent RHP Maikol Lora to a minor league contract."
-    },
-    {
-      "id": 945407,
-      "person": {
-        "id": 656288,
-        "fullName": "Griffin Canning",
-        "link": "/api/v1/people/656288",
-        "nameSlug": "griffin-canning-656288"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "San Diego Padres activated RHP Griffin Canning."
-    },
-    {
-      "id": 945427,
-      "person": {
-        "id": 691548,
-        "fullName": "Rolddy Muñoz",
-        "link": "/api/v1/people/691548",
-        "nameSlug": "rolddy-munoz-691548"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Atlanta Braves activated RHP Rolddy Muñoz."
-    },
-    {
       "id": 945396,
       "person": {
         "id": 660787,
@@ -350884,86 +350544,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "New York Yankees activated RHP Yerry De los Santos."
-    },
-    {
-      "id": 945542,
-      "person": {
-        "id": 844969,
-        "fullName": "Xabiel Vasquez",
-        "link": "/api/v1/people/844969",
-        "nameSlug": "xabiel-vasquez-844969"
-      },
-      "toTeam": {
-        "id": 118,
-        "name": "Kansas City Royals",
-        "link": "/api/v1/teams/118"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Kansas City Royals signed free agent RHP Xabiel Vasquez to a minor league contract."
-    },
-    {
-      "id": 945403,
-      "person": {
-        "id": 657612,
-        "fullName": "Tim Hill",
-        "link": "/api/v1/people/657612",
-        "nameSlug": "tim-hill-657612"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "New York Yankees activated LHP Tim Hill."
-    },
-    {
-      "id": 945405,
-      "person": {
-        "id": 680474,
-        "fullName": "Max Schuemann",
-        "link": "/api/v1/people/680474",
-        "nameSlug": "max-schuemann-680474"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "New York Yankees activated LF Max Schuemann."
-    },
-    {
-      "id": 945425,
-      "person": {
-        "id": 680577,
-        "fullName": "DaShawn Keirsey Jr.",
-        "link": "/api/v1/people/680577",
-        "nameSlug": "dashawn-keirsey-jr-680577"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "resolutionDate": "2026-10-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Atlanta Braves activated CF DaShawn Keirsey Jr.."
     },
     {
       "id": 945397,
@@ -351066,6 +350646,66 @@
       "description": "Cleveland Guardians signed free agent RHP Anthony Alcantara to a minor league contract."
     },
     {
+      "id": 945416,
+      "person": {
+        "id": 823550,
+        "fullName": "Sung-Mun Song",
+        "link": "/api/v1/people/823550",
+        "nameSlug": "sung-mun-song-823550"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated 2B Sung-Mun Song."
+    },
+    {
+      "id": 945417,
+      "person": {
+        "id": 669398,
+        "fullName": "Gage Workman",
+        "link": "/api/v1/people/669398",
+        "nameSlug": "gage-workman-669398"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated 3B Gage Workman."
+    },
+    {
+      "id": 945421,
+      "person": {
+        "id": 663897,
+        "fullName": "Luke Williams",
+        "link": "/api/v1/people/663897",
+        "nameSlug": "luke-williams-663897"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Atlanta Braves activated SS Luke Williams."
+    },
+    {
       "id": 945404,
       "person": {
         "id": 695684,
@@ -351166,6 +350806,146 @@
       "description": "Atlanta Braves activated RHP Reynaldo López."
     },
     {
+      "id": 945542,
+      "person": {
+        "id": 844969,
+        "fullName": "Xabiel Vasquez",
+        "link": "/api/v1/people/844969",
+        "nameSlug": "xabiel-vasquez-844969"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Kansas City Royals signed free agent RHP Xabiel Vasquez to a minor league contract."
+    },
+    {
+      "id": 945403,
+      "person": {
+        "id": 657612,
+        "fullName": "Tim Hill",
+        "link": "/api/v1/people/657612",
+        "nameSlug": "tim-hill-657612"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "New York Yankees activated LHP Tim Hill."
+    },
+    {
+      "id": 945405,
+      "person": {
+        "id": 680474,
+        "fullName": "Max Schuemann",
+        "link": "/api/v1/people/680474",
+        "nameSlug": "max-schuemann-680474"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "New York Yankees activated LF Max Schuemann."
+    },
+    {
+      "id": 945425,
+      "person": {
+        "id": 680577,
+        "fullName": "DaShawn Keirsey Jr.",
+        "link": "/api/v1/people/680577",
+        "nameSlug": "dashawn-keirsey-jr-680577"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Atlanta Braves activated CF DaShawn Keirsey Jr.."
+    },
+    {
+      "id": 945420,
+      "person": {
+        "id": 675916,
+        "fullName": "James Karinchak",
+        "link": "/api/v1/people/675916",
+        "nameSlug": "james-karinchak-675916"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Atlanta Braves activated RHP James Karinchak."
+    },
+    {
+      "id": 945406,
+      "person": {
+        "id": 666745,
+        "fullName": "Jhony Brito",
+        "link": "/api/v1/people/666745",
+        "nameSlug": "jhony-brito-666745"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated RHP Jhony Brito."
+    },
+    {
+      "id": 945398,
+      "person": {
+        "id": 642708,
+        "fullName": "Amed Rosario",
+        "link": "/api/v1/people/642708",
+        "nameSlug": "amed-rosario-642708"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "New York Yankees activated 3B Amed Rosario."
+    },
+    {
       "id": 945401,
       "person": {
         "id": 592450,
@@ -351184,6 +350964,46 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "New York Yankees activated RF Aaron Judge."
+    },
+    {
+      "id": 945424,
+      "person": {
+        "id": 805347,
+        "fullName": "Jim Jarvis",
+        "link": "/api/v1/people/805347",
+        "nameSlug": "jim-jarvis-805347"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Atlanta Braves activated SS Jim Jarvis."
+    },
+    {
+      "id": 945428,
+      "person": {
+        "id": 642086,
+        "fullName": "Dominic Smith",
+        "link": "/api/v1/people/642086",
+        "nameSlug": "dominic-smith-642086"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Atlanta Braves activated DH Dominic Smith."
     },
     {
       "id": 945414,
@@ -351286,6 +351106,86 @@
       "description": "New York Yankees activated RHP Clarke Schmidt."
     },
     {
+      "id": 945429,
+      "person": {
+        "id": 700413,
+        "fullName": "Tyler Uberstine",
+        "link": "/api/v1/people/700413",
+        "nameSlug": "tyler-uberstine-700413"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Atlanta Braves activated RHP Tyler Uberstine."
+    },
+    {
+      "id": 945454,
+      "person": {
+        "id": 844966,
+        "fullName": "Maikol Lora",
+        "link": "/api/v1/people/844966",
+        "nameSlug": "maikol-lora-844966"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Dodgers signed free agent RHP Maikol Lora to a minor league contract."
+    },
+    {
+      "id": 945407,
+      "person": {
+        "id": 656288,
+        "fullName": "Griffin Canning",
+        "link": "/api/v1/people/656288",
+        "nameSlug": "griffin-canning-656288"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated RHP Griffin Canning."
+    },
+    {
+      "id": 945427,
+      "person": {
+        "id": 691548,
+        "fullName": "Rolddy Muñoz",
+        "link": "/api/v1/people/691548",
+        "nameSlug": "rolddy-munoz-691548"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Atlanta Braves activated RHP Rolddy Muñoz."
+    },
+    {
       "id": 945400,
       "person": {
         "id": 641555,
@@ -351304,6 +351204,106 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "New York Yankees activated C J.C. Escarra."
+    },
+    {
+      "id": 945409,
+      "person": {
+        "id": 678184,
+        "fullName": "Garrett Hawkins",
+        "link": "/api/v1/people/678184",
+        "nameSlug": "garrett-hawkins-678184"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated RHP Garrett Hawkins."
+    },
+    {
+      "id": 945411,
+      "person": {
+        "id": 593974,
+        "fullName": "Wandy Peralta",
+        "link": "/api/v1/people/593974",
+        "nameSlug": "wandy-peralta-593974"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated LHP Wandy Peralta."
+    },
+    {
+      "id": 945415,
+      "person": {
+        "id": 695238,
+        "fullName": "Will Wagner",
+        "link": "/api/v1/people/695238",
+        "nameSlug": "will-wagner-695238"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated DH Will Wagner."
+    },
+    {
+      "id": 945399,
+      "person": {
+        "id": 691176,
+        "fullName": "Jasson Domínguez",
+        "link": "/api/v1/people/691176",
+        "nameSlug": "jasson-dominguez-691176"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "New York Yankees activated RF Jasson Domínguez."
+    },
+    {
+      "id": 945410,
+      "person": {
+        "id": 669200,
+        "fullName": "Mason McCoy",
+        "link": "/api/v1/people/669200",
+        "nameSlug": "mason-mccoy-669200"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "resolutionDate": "2026-10-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "San Diego Padres activated 2B Mason McCoy."
     },
     {
       "id": 945389,
@@ -351328,6 +351328,126 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "Atlanta Braves recalled RHP Owen Murphy from FCL Braves."
+    },
+    {
+      "id": 945387,
+      "person": {
+        "id": 694341,
+        "fullName": "Brendan Beck",
+        "link": "/api/v1/people/694341",
+        "nameSlug": "brendan-beck-694341"
+      },
+      "fromTeam": {
+        "id": 475,
+        "name": "FCL Yankees",
+        "link": "/api/v1/teams/475"
+      },
+      "toTeam": {
+        "id": 147,
+        "name": "New York Yankees",
+        "link": "/api/v1/teams/147"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "New York Yankees recalled RHP Brendan Beck from FCL Yankees."
+    },
+    {
+      "id": 945391,
+      "person": {
+        "id": 669165,
+        "fullName": "Kyle Hurt",
+        "link": "/api/v1/people/669165",
+        "nameSlug": "kyle-hurt-669165"
+      },
+      "fromTeam": {
+        "id": 238,
+        "name": "Oklahoma City Comets",
+        "link": "/api/v1/teams/238"
+      },
+      "toTeam": {
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "Los Angeles Dodgers recalled RHP Kyle Hurt from Oklahoma City Comets."
+    },
+    {
+      "id": 945393,
+      "person": {
+        "id": 606996,
+        "fullName": "Kyle Hart",
+        "link": "/api/v1/people/606996",
+        "nameSlug": "kyle-hart-606996"
+      },
+      "fromTeam": {
+        "id": 410,
+        "name": "ACL Padres",
+        "link": "/api/v1/teams/410"
+      },
+      "toTeam": {
+        "id": 135,
+        "name": "San Diego Padres",
+        "link": "/api/v1/teams/135"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "San Diego Padres recalled LHP Kyle Hart from ACL Padres."
+    },
+    {
+      "id": 945388,
+      "person": {
+        "id": 702047,
+        "fullName": "Alex Cook",
+        "link": "/api/v1/people/702047",
+        "nameSlug": "alex-cook-702047"
+      },
+      "fromTeam": {
+        "id": 234,
+        "name": "Durham Bulls",
+        "link": "/api/v1/teams/234"
+      },
+      "toTeam": {
+        "id": 139,
+        "name": "Tampa Bay Rays",
+        "link": "/api/v1/teams/139"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "Tampa Bay Rays recalled RHP Alex Cook from Durham Bulls."
+    },
+    {
+      "id": 945392,
+      "person": {
+        "id": 676467,
+        "fullName": "Colton Gordon",
+        "link": "/api/v1/people/676467",
+        "nameSlug": "colton-gordon-676467"
+      },
+      "fromTeam": {
+        "id": 5015,
+        "name": "Biloxi Shuckers",
+        "link": "/api/v1/teams/5015"
+      },
+      "toTeam": {
+        "id": 158,
+        "name": "Milwaukee Brewers",
+        "link": "/api/v1/teams/158"
+      },
+      "date": "2026-10-08",
+      "effectiveDate": "2026-10-08",
+      "typeCode": "CU",
+      "typeDesc": "Recalled",
+      "description": "Milwaukee Brewers recalled LHP Colton Gordon from Biloxi Shuckers."
     },
     {
       "id": 945390,
@@ -351378,30 +351498,6 @@
       "description": "New York Yankees recalled RHP Luis Gil from FCL Yankees."
     },
     {
-      "id": 945393,
-      "person": {
-        "id": 606996,
-        "fullName": "Kyle Hart",
-        "link": "/api/v1/people/606996",
-        "nameSlug": "kyle-hart-606996"
-      },
-      "fromTeam": {
-        "id": 410,
-        "name": "ACL Padres",
-        "link": "/api/v1/teams/410"
-      },
-      "toTeam": {
-        "id": 135,
-        "name": "San Diego Padres",
-        "link": "/api/v1/teams/135"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "San Diego Padres recalled LHP Kyle Hart from ACL Padres."
-    },
-    {
       "id": 945386,
       "person": {
         "id": 690440,
@@ -351424,102 +351520,6 @@
       "typeCode": "CU",
       "typeDesc": "Recalled",
       "description": "New York Yankees recalled RHP Bradley Hanner from FCL Yankees."
-    },
-    {
-      "id": 945388,
-      "person": {
-        "id": 702047,
-        "fullName": "Alex Cook",
-        "link": "/api/v1/people/702047",
-        "nameSlug": "alex-cook-702047"
-      },
-      "fromTeam": {
-        "id": 234,
-        "name": "Durham Bulls",
-        "link": "/api/v1/teams/234"
-      },
-      "toTeam": {
-        "id": 139,
-        "name": "Tampa Bay Rays",
-        "link": "/api/v1/teams/139"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "Tampa Bay Rays recalled RHP Alex Cook from Durham Bulls."
-    },
-    {
-      "id": 945387,
-      "person": {
-        "id": 694341,
-        "fullName": "Brendan Beck",
-        "link": "/api/v1/people/694341",
-        "nameSlug": "brendan-beck-694341"
-      },
-      "fromTeam": {
-        "id": 475,
-        "name": "FCL Yankees",
-        "link": "/api/v1/teams/475"
-      },
-      "toTeam": {
-        "id": 147,
-        "name": "New York Yankees",
-        "link": "/api/v1/teams/147"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "New York Yankees recalled RHP Brendan Beck from FCL Yankees."
-    },
-    {
-      "id": 945392,
-      "person": {
-        "id": 676467,
-        "fullName": "Colton Gordon",
-        "link": "/api/v1/people/676467",
-        "nameSlug": "colton-gordon-676467"
-      },
-      "fromTeam": {
-        "id": 5015,
-        "name": "Biloxi Shuckers",
-        "link": "/api/v1/teams/5015"
-      },
-      "toTeam": {
-        "id": 158,
-        "name": "Milwaukee Brewers",
-        "link": "/api/v1/teams/158"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "Milwaukee Brewers recalled LHP Colton Gordon from Biloxi Shuckers."
-    },
-    {
-      "id": 945391,
-      "person": {
-        "id": 669165,
-        "fullName": "Kyle Hurt",
-        "link": "/api/v1/people/669165",
-        "nameSlug": "kyle-hurt-669165"
-      },
-      "fromTeam": {
-        "id": 238,
-        "name": "Oklahoma City Comets",
-        "link": "/api/v1/teams/238"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2026-10-08",
-      "effectiveDate": "2026-10-08",
-      "typeCode": "CU",
-      "typeDesc": "Recalled",
-      "description": "Los Angeles Dodgers recalled RHP Kyle Hurt from Oklahoma City Comets."
     },
     {
       "id": 945541,
