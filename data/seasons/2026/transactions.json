@@ -363374,6 +363374,26 @@
       "description": "Los Angeles Dodgers signed free agent LHP Carlos Peña to a minor league contract."
     },
     {
+      "id": 950009,
+      "person": {
+        "id": 845214,
+        "fullName": "Woo-jin Cho",
+        "link": "/api/v1/people/845214",
+        "nameSlug": "woo-jin-cho-845214"
+      },
+      "toTeam": {
+        "id": 141,
+        "name": "Toronto Blue Jays",
+        "link": "/api/v1/teams/141"
+      },
+      "date": "2026-11-09",
+      "effectiveDate": "2026-11-09",
+      "resolutionDate": "2026-11-09",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Toronto Blue Jays signed free agent RHP Woo-jin Cho to a minor league contract."
+    },
+    {
       "id": 949904,
       "person": {
         "id": 681520,
@@ -363414,24 +363434,28 @@
       "description": "Pittsburgh Pirates signed free agent RHP Enmanuel Nunez to a minor league contract."
     },
     {
-      "id": 950009,
+      "id": 949929,
       "person": {
-        "id": 845214,
-        "fullName": "Woo-jin Cho",
-        "link": "/api/v1/people/845214",
-        "nameSlug": "woo-jin-cho-845214"
+        "id": 686551,
+        "fullName": "Christian Cairo",
+        "link": "/api/v1/people/686551",
+        "nameSlug": "christian-cairo-686551"
+      },
+      "fromTeam": {
+        "id": 121,
+        "name": "New York Mets",
+        "link": "/api/v1/teams/121"
       },
       "toTeam": {
-        "id": 141,
-        "name": "Toronto Blue Jays",
-        "link": "/api/v1/teams/141"
+        "id": 119,
+        "name": "Los Angeles Dodgers",
+        "link": "/api/v1/teams/119"
       },
       "date": "2026-11-09",
       "effectiveDate": "2026-11-09",
-      "resolutionDate": "2026-11-09",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Toronto Blue Jays signed free agent RHP Woo-jin Cho to a minor league contract."
+      "typeCode": "CLW",
+      "typeDesc": "Claimed Off Waivers",
+      "description": "Los Angeles Dodgers claimed SS Christian Cairo off waivers from New York Mets."
     },
     {
       "id": 949940,
@@ -363456,30 +363480,6 @@
       "typeCode": "OUT",
       "typeDesc": "Outrighted",
       "description": "New York Mets sent 2B Kyren Paris outright to Syracuse Mets."
-    },
-    {
-      "id": 949929,
-      "person": {
-        "id": 686551,
-        "fullName": "Christian Cairo",
-        "link": "/api/v1/people/686551",
-        "nameSlug": "christian-cairo-686551"
-      },
-      "fromTeam": {
-        "id": 121,
-        "name": "New York Mets",
-        "link": "/api/v1/teams/121"
-      },
-      "toTeam": {
-        "id": 119,
-        "name": "Los Angeles Dodgers",
-        "link": "/api/v1/teams/119"
-      },
-      "date": "2026-11-09",
-      "effectiveDate": "2026-11-09",
-      "typeCode": "CLW",
-      "typeDesc": "Claimed Off Waivers",
-      "description": "Los Angeles Dodgers claimed SS Christian Cairo off waivers from New York Mets."
     },
     {
       "id": 950291,
@@ -372328,24 +372328,44 @@
       "description": "Pittsburgh Pirates traded C Henry Davis to Arizona Diamondbacks for 1B Tim Tawa."
     },
     {
-      "id": 951341,
+      "id": 951824,
       "person": {
-        "id": 643289,
-        "fullName": "Mauricio Dubón",
-        "link": "/api/v1/people/643289",
-        "nameSlug": "mauricio-dubon-643289"
+        "id": 642770,
+        "fullName": "Javy Guerra",
+        "link": "/api/v1/people/642770",
+        "nameSlug": "javy-guerra-642770"
       },
       "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
+        "id": 137,
+        "name": "San Francisco Giants",
+        "link": "/api/v1/teams/137"
       },
       "date": "2026-11-28",
       "effectiveDate": "2026-11-28",
       "resolutionDate": "2026-11-28",
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
-      "description": "Atlanta Braves signed free agent LF Mauricio Dubón."
+      "description": "San Francisco Giants signed free agent RHP Javy Guerra to a minor league contract."
+    },
+    {
+      "id": 951420,
+      "person": {
+        "id": 678537,
+        "fullName": "Kona Takahashi",
+        "link": "/api/v1/people/678537",
+        "nameSlug": "kona-takahashi-678537"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Arizona Diamondbacks activated RHP Kona Takahashi."
     },
     {
       "id": 951388,
@@ -372428,6 +372448,26 @@
       "description": "Detroit Tigers signed free agent RHP Gregory Santos to a minor league contract."
     },
     {
+      "id": 951705,
+      "person": {
+        "id": 668752,
+        "fullName": "Duke Ellis",
+        "link": "/api/v1/people/668752",
+        "nameSlug": "duke-ellis-668752"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Boston Red Sox signed free agent OF Duke Ellis to a minor league contract."
+    },
+    {
       "id": 951339,
       "person": {
         "id": 673357,
@@ -372446,86 +372486,6 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Baltimore Orioles signed free agent CF Luis Robert Jr.."
-    },
-    {
-      "id": 951824,
-      "person": {
-        "id": 642770,
-        "fullName": "Javy Guerra",
-        "link": "/api/v1/people/642770",
-        "nameSlug": "javy-guerra-642770"
-      },
-      "toTeam": {
-        "id": 137,
-        "name": "San Francisco Giants",
-        "link": "/api/v1/teams/137"
-      },
-      "date": "2026-11-28",
-      "effectiveDate": "2026-11-28",
-      "resolutionDate": "2026-11-28",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "San Francisco Giants signed free agent RHP Javy Guerra to a minor league contract."
-    },
-    {
-      "id": 951420,
-      "person": {
-        "id": 678537,
-        "fullName": "Kona Takahashi",
-        "link": "/api/v1/people/678537",
-        "nameSlug": "kona-takahashi-678537"
-      },
-      "toTeam": {
-        "id": 109,
-        "name": "Arizona Diamondbacks",
-        "link": "/api/v1/teams/109"
-      },
-      "date": "2026-11-28",
-      "effectiveDate": "2026-11-28",
-      "resolutionDate": "2026-11-28",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Arizona Diamondbacks activated RHP Kona Takahashi."
-    },
-    {
-      "id": 951757,
-      "person": {
-        "id": 663559,
-        "fullName": "Bailey Falter",
-        "link": "/api/v1/people/663559",
-        "nameSlug": "bailey-falter-663559"
-      },
-      "toTeam": {
-        "id": 108,
-        "name": "Los Angeles Angels",
-        "link": "/api/v1/teams/108"
-      },
-      "date": "2026-11-28",
-      "effectiveDate": "2026-11-28",
-      "resolutionDate": "2026-11-28",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Angels signed free agent LHP Bailey Falter to a minor league contract."
-    },
-    {
-      "id": 951394,
-      "person": {
-        "id": 656464,
-        "fullName": "Kevin Ginkel",
-        "link": "/api/v1/people/656464",
-        "nameSlug": "kevin-ginkel-656464"
-      },
-      "toTeam": {
-        "id": 142,
-        "name": "Minnesota Twins",
-        "link": "/api/v1/teams/142"
-      },
-      "date": "2026-11-28",
-      "effectiveDate": "2026-11-28",
-      "resolutionDate": "2026-11-28",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Minnesota Twins activated RHP Kevin Ginkel."
     },
     {
       "id": 951331,
@@ -372588,72 +372548,12 @@
       "description": "New York Mets signed free agent LHP Dietrich Enns to a minor league contract."
     },
     {
-      "id": 951705,
+      "id": 951394,
       "person": {
-        "id": 668752,
-        "fullName": "Duke Ellis",
-        "link": "/api/v1/people/668752",
-        "nameSlug": "duke-ellis-668752"
-      },
-      "toTeam": {
-        "id": 111,
-        "name": "Boston Red Sox",
-        "link": "/api/v1/teams/111"
-      },
-      "date": "2026-11-28",
-      "effectiveDate": "2026-11-28",
-      "resolutionDate": "2026-11-28",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Boston Red Sox signed free agent OF Duke Ellis to a minor league contract."
-    },
-    {
-      "id": 951340,
-      "person": {
-        "id": 678537,
-        "fullName": "Kona Takahashi",
-        "link": "/api/v1/people/678537",
-        "nameSlug": "kona-takahashi-678537"
-      },
-      "toTeam": {
-        "id": 109,
-        "name": "Arizona Diamondbacks",
-        "link": "/api/v1/teams/109"
-      },
-      "date": "2026-11-28",
-      "effectiveDate": "2026-11-28",
-      "resolutionDate": "2026-11-28",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Arizona Diamondbacks signed free agent RHP Kona Takahashi."
-    },
-    {
-      "id": 951697,
-      "person": {
-        "id": 678738,
-        "fullName": "Juan Sanchez",
-        "link": "/api/v1/people/678738",
-        "nameSlug": "juan-sanchez-678738"
-      },
-      "toTeam": {
-        "id": 144,
-        "name": "Atlanta Braves",
-        "link": "/api/v1/teams/144"
-      },
-      "date": "2026-11-28",
-      "effectiveDate": "2026-11-28",
-      "resolutionDate": "2026-11-28",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Atlanta Braves signed free agent LHP Juan Sanchez to a minor league contract."
-    },
-    {
-      "id": 951445,
-      "person": {
-        "id": 680837,
-        "fullName": "Ryan Fitzgerald",
-        "link": "/api/v1/people/680837",
-        "nameSlug": "ryan-fitzgerald-680837"
+        "id": 656464,
+        "fullName": "Kevin Ginkel",
+        "link": "/api/v1/people/656464",
+        "nameSlug": "kevin-ginkel-656464"
       },
       "toTeam": {
         "id": 142,
@@ -372663,9 +372563,9 @@
       "date": "2026-11-28",
       "effectiveDate": "2026-11-28",
       "resolutionDate": "2026-11-28",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Minnesota Twins signed free agent 3B Ryan Fitzgerald."
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Minnesota Twins activated RHP Kevin Ginkel."
     },
     {
       "id": 951831,
@@ -372708,6 +372608,86 @@
       "description": "Atlanta Braves signed free agent 2B Andy Ibáñez to a minor league contract."
     },
     {
+      "id": 951757,
+      "person": {
+        "id": 663559,
+        "fullName": "Bailey Falter",
+        "link": "/api/v1/people/663559",
+        "nameSlug": "bailey-falter-663559"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent LHP Bailey Falter to a minor league contract."
+    },
+    {
+      "id": 951340,
+      "person": {
+        "id": 678537,
+        "fullName": "Kona Takahashi",
+        "link": "/api/v1/people/678537",
+        "nameSlug": "kona-takahashi-678537"
+      },
+      "toTeam": {
+        "id": 109,
+        "name": "Arizona Diamondbacks",
+        "link": "/api/v1/teams/109"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Arizona Diamondbacks signed free agent RHP Kona Takahashi."
+    },
+    {
+      "id": 951697,
+      "person": {
+        "id": 678738,
+        "fullName": "Juan Sanchez",
+        "link": "/api/v1/people/678738",
+        "nameSlug": "juan-sanchez-678738"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent LHP Juan Sanchez to a minor league contract."
+    },
+    {
+      "id": 951341,
+      "person": {
+        "id": 643289,
+        "fullName": "Mauricio Dubón",
+        "link": "/api/v1/people/643289",
+        "nameSlug": "mauricio-dubon-643289"
+      },
+      "toTeam": {
+        "id": 144,
+        "name": "Atlanta Braves",
+        "link": "/api/v1/teams/144"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Atlanta Braves signed free agent LF Mauricio Dubón."
+    },
+    {
       "id": 951733,
       "person": {
         "id": 697811,
@@ -372746,6 +372726,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "San Francisco Giants signed free agent C Jason Delay to a minor league contract."
+    },
+    {
+      "id": 951445,
+      "person": {
+        "id": 680837,
+        "fullName": "Ryan Fitzgerald",
+        "link": "/api/v1/people/680837",
+        "nameSlug": "ryan-fitzgerald-680837"
+      },
+      "toTeam": {
+        "id": 142,
+        "name": "Minnesota Twins",
+        "link": "/api/v1/teams/142"
+      },
+      "date": "2026-11-28",
+      "effectiveDate": "2026-11-28",
+      "resolutionDate": "2026-11-28",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Minnesota Twins signed free agent 3B Ryan Fitzgerald."
     },
     {
       "id": 951751,
@@ -380072,26 +380072,6 @@
       "description": "Chicago Cubs signed free agent RHP Kasen McCawley to a minor league contract."
     },
     {
-      "id": 952735,
-      "person": {
-        "id": 664747,
-        "fullName": "Alexis Díaz",
-        "link": "/api/v1/people/664747",
-        "nameSlug": "alexis-diaz-664747"
-      },
-      "toTeam": {
-        "id": 111,
-        "name": "Boston Red Sox",
-        "link": "/api/v1/teams/111"
-      },
-      "date": "2026-12-15",
-      "effectiveDate": "2026-12-15",
-      "resolutionDate": "2026-12-15",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Boston Red Sox signed free agent RHP Alexis Díaz to a minor league contract."
-    },
-    {
       "id": 952923,
       "person": {
         "id": 683490,
@@ -380170,6 +380150,26 @@
       "typeCode": "SFA",
       "typeDesc": "Signed as Free Agent",
       "description": "Chicago Cubs signed free agent C Matt O'Neill to a minor league contract."
+    },
+    {
+      "id": 952735,
+      "person": {
+        "id": 664747,
+        "fullName": "Alexis Díaz",
+        "link": "/api/v1/people/664747",
+        "nameSlug": "alexis-diaz-664747"
+      },
+      "toTeam": {
+        "id": 111,
+        "name": "Boston Red Sox",
+        "link": "/api/v1/teams/111"
+      },
+      "date": "2026-12-15",
+      "effectiveDate": "2026-12-15",
+      "resolutionDate": "2026-12-15",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Boston Red Sox signed free agent RHP Alexis Díaz to a minor league contract."
     },
     {
       "id": 952776,
