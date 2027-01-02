@@ -1,0 +1,6 @@
+{
+  "copyright": "Copyright 2027 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+  "link": "/api/v1/teams/147/roster",
+  "teamId": 147,
+  "rosterType": "fullSeason"
+}
